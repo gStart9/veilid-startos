@@ -120,7 +120,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
     effects,
     { imageId: 'veilid' },
     sdk.Mounts.of().mountVolume({
-      volumeId: 'veilid',
+      volume: sdk.volumes.veilid,
       subpath: null,
       mountpoint: dataDir,
       readonly: false,
