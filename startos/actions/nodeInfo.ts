@@ -24,7 +24,7 @@ export const nodeInfo = sdk.Action.withoutInput(
       effects,
       { imageId: 'veilid' },
       sdk.Mounts.of().mountVolume({
-        volumeId: 'veilid',
+        volume: sdk.volumes.veilid,
         subpath: null,
         mountpoint: dataDir,
         readonly: true,
